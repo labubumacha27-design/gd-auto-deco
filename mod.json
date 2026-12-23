@@ -1,0 +1,24 @@
+{
+	"geode": "6.1.0",
+	"gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091", "ios": "2.2091" },
+	"id": "tunombre.decorador-ia",
+	"name": "Decorador IA",
+	"version": "v1.0.0",
+	"developer": "TuNombre",
+	"description": "Chatea con una IA para decorar tu nivel en el editor.",
+	"dependencies": { "geode.node-ids": ">=v1.23.3" },
+	"settings": {
+		"api-key": {
+			"name": "API Key",
+			"description": "Tu clave de Gemini u otro proveedor. No la compartas.",
+			"type": "string",
+			"default": ""
+		},
+		"endpoint": {
+			"name": "URL de la API",
+			"type": "string",
+			"default": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+		},
+		"model": { "name": "Modelo", "type": "string", "default": "gemini-3.8-flash" }
+	}
+}
